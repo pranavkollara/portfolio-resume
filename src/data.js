@@ -8,12 +8,12 @@ export const ME = {
   available: "Software Engineer at Capgemini · Mumbai",
   headline: { plain: "Building reliable backends,", accent: "one service at a time." },
   meta: ["BE, Electronics & Computer Science", "Mumbai, India · Class of 2025"],
-  lead: "I'm a backend-focused software engineer. I build microservices with Java, Spring Boot and Kafka, and full-stack apps with React and Node.js.",
+  lead: "I'm a backend-focused software engineer. I build microservices with Java, Spring Boot and Kafka, and frontends with Angular and React.",
   rotating: [
     "Designing Spring Boot microservices",
     "Wiring event-driven systems with Kafka",
-    "Building REST APIs and React dashboards",
-    "Solving DSA problems on LeetCode",
+    "Building Angular features for a BMW client app",
+    "Solving DSA problems on LeetCode (245+)",
   ],
   ticker: [
     ["Currently:", "Software Engineer at Capgemini"],
@@ -26,14 +26,14 @@ export const ME = {
   links: {
     GitHub: "https://github.com/pranavkollara",
     LeetCode: "https://leetcode.com/u/kollarapranav",
-    // LinkedIn: "https://www.linkedin.com/in/your-handle", // add your profile URL to show the LinkedIn icon
+    LinkedIn: "https://www.linkedin.com/in/pranavkollara/",
   },
   aboutTitle: "I build the systems behind the screen",
   about: [
-    "I'm a software engineer at Capgemini in Mumbai, where I build and maintain Spring Boot microservices for a financial system: REST APIs between services, and event-driven processing with Apache Kafka.",
+    "I'm a software engineer at Capgemini in Mumbai. I've built Spring Boot microservices for a Nordic credit card platform, including a card-blocking API and event-driven processing with Apache Kafka, and I now build Angular features for a BMW client application.",
     "Before that, as a full-stack intern, I built a document-processing and OCR pipeline on the MERN stack and raised its OCR accuracy by 17%. I studied Electronics & Computer Science at Thakur College of Engineering and Technology, and I enjoy backend work, distributed systems and a good algorithms problem.",
   ],
-  stats: [["+17%", "OCR accuracy"], ["8.0", "GPA / 10"], ["1.5+", "Years building software"]],
+  stats: [["+17%", "OCR accuracy"], ["245+", "LeetCode problems"], ["8.0", "GPA / 10"]],
   interests: [
     ["Backend development", "Services and APIs that stay reliable under load."],
     ["Distributed systems", "Microservices and event-driven messaging with Kafka."],
@@ -41,20 +41,28 @@ export const ME = {
     ["Problem solving", "Breaking hard problems into simple steps."],
   ],
   skills: [
-    { file: "LANG.mod", title: "Languages", desc: "Java first; the rest when the job needs it.", items: ["Java", "JavaScript", "C++"] },
+    { file: "LANG.mod", title: "Languages", desc: "Java first; the rest when the job needs it.", items: ["Java", "JavaScript", "TypeScript", "C++"] },
     { file: "BACKEND.mod", title: "Backend & Messaging", desc: "Services that stay up and talk to each other.", items: ["Spring Boot", "Microservices", "REST API", "Node.js", "Express", "Kafka"] },
     { file: "DATA.mod", title: "Databases & Cloud", desc: "Where the data lives.", items: ["MySQL", "MongoDB", "AWS"] },
-    { file: "UI.mod", title: "Frontend & Tools", desc: "Interfaces and the tools around them.", items: ["React", "Tailwind CSS", "Git", "Postman", "Linux"] },
+    { file: "UI.mod", title: "Frontend & Tools", desc: "Interfaces and the tools around them.", items: ["Angular", "React", "Tailwind CSS", "Git", "Postman", "Linux"] },
   ],
   timeline: [
     {
       org: "Capgemini",
       role: "Software Engineer · Jul 2025 – Present",
       bullets: [
-        "Develop and maintain scalable Spring Boot microservices for a financial system.",
-        "Build and test REST APIs for reliable communication between services.",
+        "BMW client application (Angular, TypeScript): building frontend features and reusable UI components wired to backend REST APIs.",
+        "Debugging and fixing UI issues with the backend and QA teams in Agile sprints.",
+        "Nordic credit card platform (Java, Spring Boot, Kafka): built and maintained scalable microservices.",
+        "Built a card-blocking REST API for cards reported lost, stolen or under suspected fraud.",
         "Implemented event-driven, asynchronous processing with Apache Kafka.",
-        "Work on debugging and system integration across services.",
+      ],
+    },
+    {
+      org: "Capgemini",
+      role: "Software Engineer Intern · Feb 2025 – Jun 2025",
+      bullets: [
+        "Trained in Java, React and Generative AI, then converted to a full-time Software Engineer role.",
       ],
     },
     {
@@ -120,21 +128,39 @@ export const PROJECTS = [
   },
   {
     slug: "financial-microservices",
-    title: "Microservices Financial System",
+    title: "Credit Card Platform Microservices",
     kind: "Backend",
     year: 2025,
     color: ["#ffd23f", "#ff6a3d"],
-    desc: "Scalable Spring Boot microservices for a financial system, connected with REST APIs and Apache Kafka. Built at Capgemini.",
+    desc: "Spring Boot microservices for a Nordic credit card platform, including a card-blocking API, connected with REST and Apache Kafka. Built at Capgemini.",
     tags: ["Java", "Spring Boot", "Microservices", "REST API", "Kafka"],
     caseStudy: {
-      problem: "A financial system needs many independent services that stay reliable while they talk to each other.",
+      problem: "A credit card platform needs many independent services that stay reliable while they talk to each other, and cards must be blocked fast when they're lost, stolen or used for fraud.",
       approach: [
         "Developed and maintained scalable microservices with Spring Boot.",
+        "Built a card-blocking REST API for cards reported lost, stolen or under suspected fraud.",
         "Built and tested REST APIs for reliable communication between services.",
         "Implemented event-driven, asynchronous processing with Apache Kafka.",
-        "Worked on debugging and system integration.",
       ],
-      result: "Ongoing work at Capgemini (Jul 2025 – present). Internal project, so there's no public code.",
+      result: "Client work at Capgemini. Internal project, so there's no public code.",
+    },
+  },
+  {
+    slug: "bmw-client-app",
+    title: "Automotive Client Application",
+    kind: "Frontend",
+    year: 2026,
+    color: ["#5ab0ff", "#1c69d4"],
+    desc: "Frontend features and reusable Angular components for a BMW client application, integrated with backend REST APIs. Built at Capgemini.",
+    tags: ["Angular", "TypeScript", "REST API", "Agile"],
+    caseStudy: {
+      problem: "A large automotive client application needs new features shipped steadily without breaking what already works.",
+      approach: [
+        "Develop and maintain frontend features in Angular and TypeScript.",
+        "Build reusable UI components and integrate them with backend REST APIs.",
+        "Debug and resolve UI issues together with the backend and QA teams in Agile sprints.",
+      ],
+      result: "Ongoing work at Capgemini. Internal client project, so there's no public code.",
     },
   },
   {

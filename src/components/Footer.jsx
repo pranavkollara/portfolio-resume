@@ -6,7 +6,7 @@ export default function Footer() {
     <footer>
       <div className="wrap">
         <span>© {new Date().getFullYear()} {fullName}</span>
-        <span>Designed &amp; built with React + Motion</span>
+        <span>Built with React &amp; three.js, using generative AI (Claude)</span>
         <button className="to-top" onClick={() => scrollToTarget(0)}>Back to top ↑</button>
       </div>
     </footer>

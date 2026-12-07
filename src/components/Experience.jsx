@@ -24,7 +24,7 @@ export default function Experience() {
           {ME.timeline.map(t => {
             const [title, date] = t.role.split(" · ");
             return (
-              <Reveal className="stop" key={t.org}>
+              <Reveal className="stop" key={t.org + t.role}>
                 <span className="stop-dot" aria-hidden="true" />
                 <div className="stop-date">{date}</div>
                 <div className="stop-main">
