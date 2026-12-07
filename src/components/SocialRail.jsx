@@ -1,5 +1,6 @@
 import Icon from "./Icons.jsx";
 import { ME } from "../data.js";
+import RocketTop from "./RocketTop.jsx";
 
 /* Fixed icon rail on the left (desktop) and the email on the right; they rise in after the intro */
 export default function SocialRail({ ready = true }) {
@@ -13,9 +14,11 @@ export default function SocialRail({ ready = true }) {
         <span className="rail-line" />
       </aside>
       <aside className={`rail rail-right rise ${ready ? "in" : ""}`} style={{ "--d": "1.35s" }}>
+        <RocketTop variant="rail" />
         <a href={`mailto:${ME.email}`} className="rail-email">{ME.email}</a>
         <span className="rail-line" />
       </aside>
+      <RocketTop variant="corner" />
     </>
   );
 }
